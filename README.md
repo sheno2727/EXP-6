@@ -84,7 +84,6 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-<img width="1212" height="1280" alt="image" src="https://github.com/user-attachments/assets/477a0fa5-e2ec-40b1-907c-74b1846a1890" />
 
 **Figure 4:** LVDT characteristics
 
