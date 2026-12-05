@@ -45,6 +45,11 @@ In practice, a small residual voltage is observed at the null position due to ca
 3. The core displacement should not exceed the maximum range of the LVDT.
 4. Always start each set of readings from the null position.
 
+###DIAGRAM
+
+<img width="1600" height="1507" alt="image" src="https://github.com/user-attachments/assets/f9bd81b5-dd06-4868-8c79-6b804eec02ee" />
+
+
 ## CIRCUIT DIAGRAM
 
 <img width="784" height="469" alt="image" src="https://github.com/user-attachments/assets/39cc5c82-7ade-418d-8b03-6351d1b88e47" />
