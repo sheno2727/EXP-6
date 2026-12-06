@@ -75,8 +75,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ## OBSERVATION TABLE
 
+<img width="1600" height="884" alt="image" src="https://github.com/user-attachments/assets/f15265aa-b848-4aca-b3c4-66fba53f347b" />
 
-<img width="2048" height="540" alt="image" src="https://github.com/user-attachments/assets/5575fa88-ec42-45c4-9603-b7bdf6262780" />
 ## FORMULA
 
 - **Sensitivity S = ΔVo / Δx (V/mm)**
@@ -84,8 +84,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ΔVo – change in output voltage; Δx – corresponding change in core displacement.
 
 ## MODEL GRAPH
-
-<img width="837" height="1214" alt="image" src="https://github.com/user-attachments/assets/c64d10e1-8ac0-4c30-a138-ba9b5025c828" />
+<img width="1320" height="1599" alt="image" src="https://github.com/user-attachments/assets/6d7369f6-841d-4c6e-9e10-8ca44a5d3e88" />
 
 ### Displacement vs output voltage (positive and negative directions)
 
